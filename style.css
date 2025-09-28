@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Courier New", Courier, monospace;
+  background-color: white;
+}
+
+.all-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+  padding: 1em;
+}
+
+button {
+  font-size: 1.8em;
+  padding: 1.5em;
+  border-radius: 0.8em;
+  flex: 1;
+  min-width: 200px;
+  max-width: 300px;
+}
+
+.all-buttons .one {
+  background-color: green;
+}
+
+.all-buttons .two {
+  background-color: red;
+}
+
+.all-buttons .three {
+  background-color: blue;
+}
+
+/* mobile responsive */
+@media (max-width: 768px) {
+  .all-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  button {
+    width: 80%;
+    max-width: none;
+    min-width: auto;
+    font-size: 1.5em;
+    padding: 1.2em;
+  }
+}
+
+@media (max-width: 480px) {
+  button {
+    width: 90%;
+    font-size: 1.3em;
+    padding: 1em;
+  }
+}
+
+/* another large screens */
+@media (min-width: 1200px) {
+  .all-buttons {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
